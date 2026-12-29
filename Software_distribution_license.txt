@@ -1,0 +1,84 @@
+PREAMBLE
+
+This License is not an open-source license within the meaning of the Open Source Definition or the Free Software Foundation’s criteria. It deliberately departs from both the BSD and GPL traditions in one decisive respect: it prohibits the use of the licensed work, in whole or in part, for the training, fine-tuning, distillation, or development of artificial intelligence systems. The BSD tradition grants broad permissive freedom; the GPL tradition demands reciprocal source disclosure. This License borrows the attribution mechanism of BSD and the source-availability discipline of GPL, but it refuses to treat the work as a resource for machine learning. The author’s position is plain: a work released for human study and human engineering is not thereby released for ingestion by models that convert collective intellectual effort into unaccountable statistical weights. This License is a copyright license, not a public-domain dedication, and it is drafted to operate within the minimum standards of the Berne Convention and the national copyright laws of the jurisdictions in which the work is distributed.
+
+SUBJECT MATTER
+
+This License governs the use, reproduction, modification, and distribution of the software identified in the copyright notice affixed to the work (the “Software”). It fuses two mechanisms: (a) the BSD-style condition that copyright notices, the list of conditions, and the disclaimer be preserved in source and binary distributions; and (b) a GPL-style condition that modified versions be made available in source form to recipients, but without imposing copyleft on the recipient’s entire program. The defining restriction is the Artificial Intelligence Prohibition set out in Section 3. Any distribution that does not carry this License intact, including the Artificial Intelligence Prohibition, is outside the scope of the permission granted.
+
+RULES
+
+(1) Absatz 1 — Definitions
+
+1. Nummer 1 — “Software” means the source code, object code, documentation, and any associated files released by the copyright holder under this License.
+2. Nummer 2 — “Derivative Work” means any work that is based on the Software and in which the Software is translated, adapted, arranged, or otherwise modified, including any work that links to or incorporates the Software.
+3. Nummer 3 — “AI System” means any machine-learning model, neural network, generative system, or automated inference or training pipeline, whether existing now or developed later.
+4. Nummer 4 — “AI Training” includes, without limitation:
+   a) feeding the Software or any Derivative Work into a training, fine-tuning, or distillation process;
+   aa) using the Software to generate synthetic data for the training of an AI System;
+   bb) extracting patterns, token sequences, embeddings, or statistical information from the Software for the purpose of developing or improving an AI System;
+   cc) using outputs of the Software as a teacher signal, reward signal, or evaluation benchmark for an AI System.
+
+(2) Absatz 2 — Grant of Permission
+
+1. Nummer 1 — Subject to compliance with this License, the copyright holder grants you a non-exclusive, worldwide, royalty-free permission to:
+   a) use the Software for human study, research, and engineering;
+   aa) reproduce the Software in source or binary form;
+   bb) modify the Software and create Derivative Works;
+   cc) distribute the Software and Derivative Works, provided that every copy carries this License intact.
+2. Nummer 2 — This permission does not include any right to use the Software for AI Training. The Artificial Intelligence Prohibition in Absatz 3 operates as a condition of the permission granted in this Absatz.
+
+(3) Absatz 3 — Artificial Intelligence Prohibition
+
+1. Nummer 1 — You may not use the Software, any Derivative Work, or any portion thereof for AI Training.
+2. Nummer 2 — The prohibition in Nummer 1 applies regardless of:
+   a) whether the AI Training occurs for commercial or non-commercial purposes;
+   aa) whether the AI System is ultimately distributed, hosted as a service, or kept internal;
+   bb) whether the Software is used directly, indirectly, in modified form, or as part of a larger dataset.
+3. Nummer 3 — You may not circumvent the prohibition in Nummer 1 by:
+   a) transforming the Software into another representation (including tokenization, vectorization, or embedding) for the purpose of AI Training;
+   aa) authorizing, instructing, or permitting a third party to perform any act that would be prohibited if performed by you;
+   bb) distributing the Software to a third party without causing that third party to be bound by this Absatz 3.
+4. Nummer 4 — Any use of the Software for AI Training is a material breach of this License and terminates the permission granted in Absatz 2 automatically, without notice.
+
+(4) Absatz 4 — Conditions of Distribution
+
+1. Nummer 1 — Redistributions of source code must retain the copyright notice, this list of conditions, the disclaimer in Absatz 6, and the Artificial Intelligence Prohibition in Absatz 3.
+2. Nummer 2 — Redistributions in binary form must reproduce the same materials in the documentation or other materials provided with the distribution.
+3. Nummer 3 — Modified versions must be accompanied by a source-form version of the modifications, made available to recipients of the modified version at no additional charge beyond the cost of physical distribution.
+4. Nummer 4 — Neither the name of the copyright holder nor the names of contributors may be used to endorse or promote products derived from the Software without specific prior written permission.
+5. Nummer 5 — Any distribution that omits, alters, or fails to carry forward the Artificial Intelligence Prohibition is void, and the distributor’s permission to distribute under this License terminates.
+
+(5) Absatz 5 — Audit and Remedies for AI Breach
+
+1. Nummer 1 — Upon reasonable written request by the copyright holder, you must provide a written certification describing:
+   a) the purposes for which the Software is used;
+   aa) whether the Software has been made available to any entity engaged in AI development or training;
+   bb) the identity of any such entity.
+2. Nummer 2 — If the copyright holder has a reasonable, documented belief that you have used the Software for AI Training in breach of Absatz 3, you must permit an independent auditor, bound by confidentiality, to inspect records sufficient to determine compliance. Refusal to permit inspection creates a rebuttable presumption of breach.
+3. Nummer 3 — In addition to termination, the copyright holder may claim liquidated damages in the amount of [amount to be fixed by the copyright holder] per breach, which the parties agree is a reasonable estimate of the harm to the author’s exclusive rights and is not a penalty. This remedy is without prejudice to any other remedy available under applicable copyright law.
+
+(6) Absatz 6 — Disclaimer
+
+THE SOFTWARE IS PROVIDED “AS IS” AND “AS AVAILABLE,” WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE, WHETHER IN CONTRACT, TORT, OR OTHERWISE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+(7) Absatz 7 — Termination and Survival
+
+1. Nummer 1 — Permission under this License terminates automatically upon any breach of Absatz 3 or Absatz 4.
+2. Nummer 2 — Absatz 3 (Artificial Intelligence Prohibition), Absatz 5 (Audit and Remedies), Absatz 6 (Disclaimer), and this Absatz 7 survive termination.
+
+(8) Absatz 8 — Governing Law and Interpretation
+
+1. Nummer 1 — This License is a copyright license. It does not grant any patent, trademark, or trade-secret right. Nothing in this License shall be construed as a waiver of any right not expressly granted.
+2. Nummer 2 — This License shall be construed in accordance with the copyright law of the jurisdiction in which the copyright holder resides, supplemented by the minimum standards of the Berne Convention. If any provision is held unenforceable in a particular jurisdiction, that provision shall be enforced to the maximum extent permitted, and the remaining provisions shall remain in effect.
+3. Nummer 3 — A breach of Absatz 3 constitutes copyright infringement insofar as it exceeds the scope of the permission granted, and the copyright holder may pursue remedies under applicable copyright law in addition to the remedies specified in Absatz 5.
+
+SIGNATURE AND CONTACT
+
+Copyright Holder / Author: HUAFALIN-ff0
+Year of First Publication: 2026
+Last Edited: 2026
+
+Contact Email: 3665798236@qq.com
+
+Notice to Recipients: This License is not an open-source license. It is a source-available copyright license that conditions permission on the Artificial Intelligence Prohibition. If you do not agree to Absatz 3, you have no permission to use the Software.
